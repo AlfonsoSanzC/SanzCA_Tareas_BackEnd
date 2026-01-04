@@ -28,10 +28,4 @@ Actualmente, este proyecto incluye varios servlets que manejan diferentes funcio
 
 ## Autores
 
-<h4>Alfonso Sanz Carmona, 2ºDAW B.</h4>
-
-<sub>(https://github.com/AlfonSanzC)</sub> 
-
-<h4 align="center">
-:construction: Proyecto en construcción :construction:
-</h4>
+<h4>Alfonso Sanz Carmona.</h4>
