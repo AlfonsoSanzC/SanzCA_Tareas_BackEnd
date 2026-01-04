@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>Formulario de Saludo</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="../css/estilos.css">
+    </head>
+    <body>
+        <form action="../jsp/saludo.jsp" method="post">
+             <div id="pagina_form">
+                 <h2>Entrada de datos</h2>
+                 <table>
+                     <tr>
+                         <td><label for="nombre">Nombre:</label></td>
+                         <td><input type="text" id="nombre" name="nombre" required></td>
+                     </tr>
+                     <tr>
+                         <td><label>Sexo:</label></td>
+                         <td>
+                             <input type="radio" id="hombre" name="sexo" value="Hombre" required>
+                             <label for="hombre">Hombre</label>
+                             <input type="radio" id="mujer" name="sexo" value="Mujer" required>
+                             <label for="mujer">Mujer</label>
+                         </td>
+                     </tr>
+                 </table>
+                 <br>
+                 <input type="submit" value="Enviar">
+             </div>
+        </form>
+    </body>
+</html>

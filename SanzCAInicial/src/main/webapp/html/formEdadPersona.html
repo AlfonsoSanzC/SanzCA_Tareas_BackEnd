@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="../css/estilos.css">
+    </head>
+    <body>
+        <form action="../jsp/edadPersona.jsp" method="post">
+            <div id="pagina_form">
+                <h2>Edad de una persona</h2>
+                <table>
+                    <tr>
+                        <td><label for="nombre">Nombre:</label></td>
+                        <td><input type="text" id="nombre" name="nombre" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="fechaNacimiento">Fecha Nacimiento:</label></td>
+                        <td><input type="date" id="fechaNacimiento" name="fechaNacimiento"></td>
+                    </tr>
+                </table>
+                <input type="submit" name="enviar" value="Enviar">
+            </div>
+        </form>
+    </body>
+</html>

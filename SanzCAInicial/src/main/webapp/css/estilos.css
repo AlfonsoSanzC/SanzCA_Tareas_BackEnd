@@ -1,0 +1,160 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: lightblue;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+.pagina_form {
+    margin: 80px auto 0;
+    padding: 20px;
+    border: 3px solid black;
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    width: 90%;
+    box-sizing: border-box;
+}
+
+.pagina_form {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+
+.pagina_form form {
+    width: 100%;
+    text-align: center;
+}
+
+.pagina_form form > * {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.header {
+    width: 100%;
+    max-width: 900px;
+    background: lightblue;
+    text-align: center;
+}
+
+.titulo-principal {
+    font-size: 2em;
+    margin-bottom: 0;
+    background: lightblue;
+}
+
+.subtitulos {
+    display: flex;
+    margin-top: 40px;
+    justify-content: space-between;
+    background: lightblue;
+    width: 100%;
+}
+
+.titulo1{
+    font-size: 1.5em;
+
+}
+.titulo2{
+    font-size: 1.5em;
+
+}
+.content {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 900px;
+    background: lightblue;
+}
+
+.index, .jsps {
+    background-color: lightcoral;
+    border: 2px solid black;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    width: 42%;
+    border: 3px solid black;
+}
+
+.index {
+    width: auto;
+    margin-left: -150px;
+}
+
+.jsps {
+    margin-right: -150px;
+}
+
+.llamadas {
+    background-color: lightcoral;
+
+}
+
+.llamadas li {
+    background-color: lightcoral;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.llamadas a {
+    background-color: lightcoral;
+    color: blue;
+    padding: 3px;
+}
+
+.recordarUsuario {
+    display: flex;
+    align-items: center;
+}
+
+.recordarUsuario input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.borderForm {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border: 3px solid blue;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.borderForm h1 {
+    position: absolute;
+    top: -15px; 
+    left: 20px;
+    background-color: lightblue;
+    padding: 0 10px;
+    margin: 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.imagen-contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.moneda-imagen {
+    width: 80px; 
+    height: 80px; 
+    object-fit: contain; 
+}

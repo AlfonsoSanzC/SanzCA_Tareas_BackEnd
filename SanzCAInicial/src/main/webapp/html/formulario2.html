@@ -1,0 +1,71 @@
+<html lang="es">
+    <head>
+        <title>Formulario</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Entrada de datos</h1>
+        <form action="../Datos2" method="post">
+            <label><strong>Nombre: </strong></label>
+            <input type="text" name="Nombre"><br><br>
+            <label><strong>Apellidos: </strong></label>
+            <input type="text" name="Apellidos"><br><br>
+            <label><strong>Fecha Nacimiento: </strong></label>
+            <input type="date" name="Fecha_nacimiento"/><br><br>
+            
+
+             <div class="preferencias">
+            <label><strong>Preferencias:</strong></label>
+            <div class="preferencia">
+                <input type="checkbox" name="Preferencias:" value="Musica">
+                <label for="Musica" name="Musica"><strong>Música</strong></label>
+            </div>
+            <div class="preferencia">
+                <input type="checkbox" name="Preferencias:" value="Teatro">
+                <label for="Teatro"><strong>Teatro</strong></label>
+            </div>
+            <div class="preferencia">
+                <input type="checkbox" name="Preferencias:" value="Cine">
+                <label for="preferencias"><strong>Cine</strong></label>
+            </div>
+            <div class="preferencia">
+                <input type="checkbox" name="Preferencias:" value="Videojuegos">
+                <label for="preferencias"><strong>Videojuegos</strong></label>
+            </div>
+        </div><br>
+            
+             
+            <label for="Sistemas operativos"><strong>Sistema Operativo</strong></label>
+            <select id="Sistemas operativos" name="Sistemas_operativos">
+                <optgroup label="S.O">
+                    <option value="Ninguno">Elije uno...</option>
+                    <option value="Windows">Windows</option>
+                    <option value="Linux">Linux</option>
+                    <option value="Macintosh">Macintosh</option>
+                    <option value="Solaris">Solaris</option>
+                </optgroup>
+            </select>
+            <br><br>
+            
+            <label for="genero"><strong>Genero:</strong></label>
+            
+                <input type="radio" name="Genero" value="Hombre" checked>
+                <label><strong>Hombre</strong></label>
+            
+                <input type="radio" name="Genero" value="Mujer">
+                <label><strong>Mujer</strong></label>
+                
+                <input type="radio" name="Genero" value="Otro">
+                <label><strong>Otro</strong></label>
+                
+                <br>
+            
+            <h4>Bot&oacute;n de enviar con m&eacute;todo Get:</h3>
+            <input type="submit" name="Enumeration"/>
+            <br><br>
+            <h4>Bot&oacute;n de enviar con m&eacute;todo Map:</h3>
+            <input type="submit" name="Map"/>
+            
+    </body>
+</html>
